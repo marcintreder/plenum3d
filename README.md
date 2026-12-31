@@ -54,9 +54,7 @@ The app runs at `http://localhost:5173`. Backend API routes (`/api/*`) are serve
 
 ## Deployment
 
-```bash
-vercel deploy --prod
-```
+Use Vercel’s connected Git deployment, if configured. For manual deployment, use a separately installed Vercel CLI and follow Vercel’s current deployment instructions. The CLI is intentionally not an application dependency: the app itself only needs its build and runtime packages.
 
 Set these environment variables in the Vercel dashboard:
 - `VITE_GOOGLE_CLIENT_ID`
